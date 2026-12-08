@@ -1,0 +1,20 @@
+{
+  "name": "asynclit",
+  "package": "asynclit",
+  "version": "1.0.0",
+  "title": "مكتبة asynclit للغة APL",
+  "description": "مكتبة asynclit للغة APL. كلمات عربية للغة APL تلف حزمة asynclit.",
+  "entry": "asynclit_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "asynclit"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "asynclit"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-asynclit"
+}
